@@ -1,0 +1,12 @@
+/workspaces/lis-t/src/LisCommon/bin/Debug/net7.0/LisCommon.deps.json
+/workspaces/lis-t/src/LisCommon/bin/Debug/net7.0/LisCommon.dll
+/workspaces/lis-t/src/LisCommon/bin/Debug/net7.0/LisCommon.pdb
+/workspaces/lis-t/src/LisCommon/obj/Debug/net7.0/LisCommon.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/lis-t/src/LisCommon/obj/Debug/net7.0/LisCommon.AssemblyInfoInputs.cache
+/workspaces/lis-t/src/LisCommon/obj/Debug/net7.0/LisCommon.AssemblyInfo.cs
+/workspaces/lis-t/src/LisCommon/obj/Debug/net7.0/LisCommon.csproj.CoreCompileInputs.cache
+/workspaces/lis-t/src/LisCommon/obj/Debug/net7.0/LisCommon.sourcelink.json
+/workspaces/lis-t/src/LisCommon/obj/Debug/net7.0/LisCommon.dll
+/workspaces/lis-t/src/LisCommon/obj/Debug/net7.0/refint/LisCommon.dll
+/workspaces/lis-t/src/LisCommon/obj/Debug/net7.0/LisCommon.pdb
+/workspaces/lis-t/src/LisCommon/obj/Debug/net7.0/ref/LisCommon.dll
